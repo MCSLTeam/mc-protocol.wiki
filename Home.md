@@ -1,1 +1,1 @@
-Welcome to the mc_protocol wiki!
+欢迎来到 **mc_protocol** 的官方Wiki！在这里，你可以了解、学习这个库的详细用法。
