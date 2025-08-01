@@ -76,10 +76,6 @@ mani = ManifestVersion("./") # 初始化ManifestVersion类
 | getVersionTime   | str         | 获取版本时间         |
 | getVersionReleaseTime   | str      | 获取版本的Release事件         |
 --------------------------------------------
-
-
-
-
 ***
 ## Color类
 注意：**Color类**绝大多数方法都是**静态**方法，不需要实例化Color类。
@@ -133,7 +129,7 @@ Color.getMinecraftColorCode("red") # 返回§c
 --------------------------------------------
 也可以通过`Color类`的注释来查阅。
 
-
+***
 ## PlayerUtils
 _!_ 本类中大多数方法为**静态方法**，不需要实例化本类。
 
@@ -166,5 +162,3 @@ size默认为64, savePath必须是一个**合法的路径+文件名**，保存�
 PlayerUtils.getPlayerSkinFromMinotar(id="wumienb", savePath=".\a.png")
 ```
 与上面的`getPlayerAvatarFromMinotar`大同小异。  
-
-```
