@@ -132,3 +132,39 @@ Color.getMinecraftColorCode("red") # 返回§c
 | §m   | strikethrough    | 删除线         |  
 --------------------------------------------
 也可以通过`Color类`的注释来查阅。
+
+
+## PlayerUtils
+_!_ 本类中大多数方法为**静态方法**，不需要实例化本类。
+
+### 方法
+#### getOfflinePlayerUUID
+```python
+from mc_protocol.utils.player_utils import PlayerUtils
+PlayerUtils.getOfflinePlayerUUID("wumienb")
+```
+该方法会以**uuid3**返回一个**有连字符-的字符串**
+
+#### getOnlinePlayerUUIDFromMojangRest
+```python
+PlayerUtils.getOnlinePlayerUUID("wumienb")
+```
+从[MOJANG REST](https://api.mojang.com/users/profiles/minecraft/)获取**正版玩家**的UUID。  
+返回`None`可能因为以下原因:  
+1. 网络原因导致返回码不是200
+2. 不知道原因，有异常
+
+#### getPlayerAvatarFromMinotar
+```python
+PlayerUtils.getPlayerAvatarFromMinotar(id="wumienb",size=64, savePath=".\a.png")
+```
+从[Minotar](https://minotar.net)获取玩家的头像（皮肤的头部正面部分）其中，`id`可以是**UUID**，也可以是**玩家名字**.   
+size默认为64, savePath必须是一个**合法的路径+文件名**，保存格式只能为**png**。
+
+#### getPlayerSkinFromMinotar
+```python
+PlayerUtils.getPlayerSkinFromMinotar(id="wumienb", savePath=".\a.png")
+```
+与上面的`getPlayerAvatarFromMinotar`大同小异。  
+
+```
