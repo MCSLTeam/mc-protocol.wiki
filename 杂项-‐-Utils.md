@@ -162,3 +162,20 @@ size默认为64, savePath必须是一个**合法的路径+文件名**，保存�
 PlayerUtils.getPlayerSkinFromMinotar(id="wumienb", savePath=".\a.png")
 ```
 与上面的`getPlayerAvatarFromMinotar`大同小异。  
+
+#### getOnlinePlayerProfileByJwt
+```python
+PlayerUtils.getOnlinePlayerProfileByJwt("eyJra.............")
+```
+通过Jwt（MC的AccessToken）来获取玩家信息。
+会返回以下格式的字典：
+```python
+{'id': '096d5f34c30**********a19b2d2a159', 'name': '*****', 'skins': [{'id': '412c4c30-0a9e-4c6c-a9fe-**********cd', 'state': 'ACTIVE', 'url': 'http://textures.minecraft.net/texture/2f0be92cd**********f93f379c3fb880d**********7de52f0e**********7', 'textureKey': '2f0be92cda6d50a9f0ef93f379c**********e4923e877de52f0ef**********', 'variant': 'SLIM'}], 'capes': [{'id': '*******-076e-****-834a-************', 'state': 'INACTIVE', 'url': 'http://textures.minecraft.net/texture/28de4a81688ad18b48de4a81688ad18b49e735a2356123ccb574034c06f5d336', 'alias': 'Pan'}], 'profileActions': {}}
+```
+其中：  
+| 键 | 用途         |
+|------|------------------|
+|id| 玩家的UUID|
+|name| 玩家的名字|
+|skins内的url| 皮肤下载地址|
+|capes内的url| 披风下载地址|
