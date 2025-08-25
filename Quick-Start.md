@@ -29,8 +29,8 @@ with socket.create_new_connection(("example.com", 25565), timeout=5.0) as sock:
 
 ## 下一步
 
-👉 查看 [Protocol Reference]()
- 了解支持的数据包列表
+👉 查看 [Protocol Reference](https://github.com/MCSLTeam/mc-protocol/wiki/Protocol-Reference)
+ 了解本库的基础
 
 👉 参考 User Guide
  学习如何组合多个数据包实现登录流程
